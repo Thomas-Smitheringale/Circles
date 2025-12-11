@@ -9,3 +9,11 @@ Vector2 Shape::MakeMovementVector()
 		return movement;
 	}
 }
+
+void Shape::Randomise()
+{
+	r = rand() % 256;
+	g = rand() % 256;
+	b = rand() % 256;
+	speed = (10.0 + (double)(rand() % 150)) / 10.0;
+}

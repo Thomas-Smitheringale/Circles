@@ -80,6 +80,9 @@ void Rectangle::Update(int screenWidth, int screenHeight)
 		collide = true;
 	}
 
+	if (rand() % 200 == 0)
+		Randomise();
+
 	position.addVector(MakeMovementVector());
 
 	Draw();

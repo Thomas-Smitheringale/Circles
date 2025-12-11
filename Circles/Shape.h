@@ -15,6 +15,7 @@ protected:
 	int spawnDelay = 5;
 
 	Vector2 MakeMovementVector();
+	void Randomise();
 
 private:
 };
