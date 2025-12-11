@@ -13,8 +13,6 @@ class Circle : Shape
 		void Draw();
 
 		void Update(int screenWidth, int screenHeight, std::vector<Circle>& circles);
-
-		void Randomise();
 private:
 		int radius;
 

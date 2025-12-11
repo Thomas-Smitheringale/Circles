@@ -133,10 +133,3 @@ void Circle::Update(int screenWidth,int screenHeight, std::vector<Circle>& circl
 
 
 
-void Circle::Randomise()
-{
-	r = rand() % 256;
-	g = rand() % 256;
-	b = rand() % 256;
-	speed = (10.0 + (double)(rand() % 150)) / 10.0;
-}
